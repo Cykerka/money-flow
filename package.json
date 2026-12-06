@@ -1,0 +1,20 @@
+{
+  "name": "money-flow",
+  "version": "0.1.0",
+  "private": true,
+  "description": "MONEY FLOW — AI-powered personal finance manager (Android-first, React Native + Expo + Supabase)",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "engine:test": "npm test -w @moneyflow/engine",
+    "engine:typecheck": "npm run typecheck -w @moneyflow/engine",
+    "mobile:typecheck": "npm run typecheck -w @moneyflow/mobile",
+    "mobile:start": "npm start -w @moneyflow/mobile",
+    "mobile:android": "npm run android -w @moneyflow/mobile"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

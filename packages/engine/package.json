@@ -1,0 +1,18 @@
+{
+  "name": "@moneyflow/engine",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Financial Calculation Engine — deterministic, pure TypeScript. Shared by the mobile app and Supabase Edge Functions. Platform-neutral: no Node/DOM APIs, works in React Native, Node and Deno.",
+  "type": "module",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "typescript": "~5.6.3",
+    "vitest": "^2.1.8"
+  }
+}

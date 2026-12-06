@@ -1,0 +1,29 @@
+# MONEY FLOW launcher icon (gold on black, calm premium).
+# Vector source — scripts/make-icon.ps1 rasterizes the same composition to PNG.
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FBE3A3"/>
+      <stop offset="0.55" stop-color="#F2C14E"/>
+      <stop offset="1" stop-color="#D99A2B"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" rx="180" fill="#0B0A08"/>
+  <!-- ring -->
+  <circle cx="512" cy="430" r="230" fill="none" stroke="url(#gold)" stroke-width="34"/>
+  <!-- M rising into an arrow -->
+  <path d="M 330 560 L 330 380 L 410 470 L 490 350 L 570 470 L 650 350 L 650 430"
+        fill="none" stroke="url(#gold)" stroke-width="38" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 610 300 L 700 300 L 700 390 Z" fill="url(#gold)"/>
+  <path d="M 700 300 L 640 300 L 700 360 Z" fill="url(#gold)"/>
+  <!-- coin -->
+  <circle cx="512" cy="500" r="62" fill="#0B0A08" stroke="url(#gold)" stroke-width="14"/>
+  <text x="512" y="522" font-family="Arial, sans-serif" font-size="64" font-weight="800"
+        fill="#F2C14E" text-anchor="middle">$</text>
+  <!-- wordmark -->
+  <text x="512" y="800" font-family="Arial, sans-serif" font-size="118" font-weight="800"
+        fill="#F2C14E" text-anchor="middle" letter-spacing="6">MONEY</text>
+  <text x="512" y="910" font-family="Arial, sans-serif" font-size="118" font-weight="800"
+        fill="#F4EFE6" text-anchor="middle" letter-spacing="6">FLOW</text>
+  <rect x="428" y="828" width="8" height="64" fill="#F2C14E"/>
+</svg>
