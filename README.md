@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/Cykerka/money-flow/releases/latest">
-    <img src="https://img.shields.io/badge/%E2%AC%87%20%D0%A1%D0%BA%D0%B0%D1%87%D0%B0%D1%82%D1%8C%20APK-0.1.5-F2C14E?style=for-the-badge&logo=android&logoColor=black" alt="Скачать APK"/>
+    <img src="https://img.shields.io/badge/%E2%AC%87%20%D0%A1%D0%BA%D0%B0%D1%87%D0%B0%D1%82%D1%8C%20APK-0.1.5-F2C14E?style=for-the-badge&labelColor=0B0A08&logo=android&logoColor=F2C14E" alt="Скачать APK"/>
   </a>
 </p>
 
@@ -16,8 +16,6 @@
   <img src="https://img.shields.io/badge/Offline-100%25-F2C14E?style=flat-square" alt="100% offline"/>
   <img src="https://img.shields.io/badge/License-MIT-9A7B2F?style=flat-square" alt="MIT License"/>
 </p>
-
-<h1 align="center">MONEY FLOW</h1>
 
 <p align="center">
   <b>Спокойное приложение для личных финансов.</b><br/>
