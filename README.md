@@ -55,10 +55,10 @@ MONEY FLOW — нативное Android-приложение (React Native, не
 ## 📱 Как выглядит
 
 <p align="center">
-  <img src="docs/screenshots/01-home.png" width="200" alt="Главная — Safe to Spend"/>
-  <img src="docs/screenshots/02-goals.png" width="200" alt="Цели накоплений"/>
-  <img src="docs/screenshots/03-activity.png" width="200" alt="Операции"/>
-  <img src="docs/screenshots/04-assistant.png" width="200" alt="Ассистент"/>
+  <img src="docs/screenshots/01-home.png" width="240" alt="Главная — Safe to Spend"/>
+  <img src="docs/screenshots/02-goals.png" width="240" alt="Цели накоплений"/><br/>
+  <img src="docs/screenshots/03-activity.png" width="240" alt="Операции"/>
+  <img src="docs/screenshots/04-assistant.png" width="240" alt="Ассистент"/>
 </p>
 
 <p align="center"><sub>Скриншоты сняты с релизной сборки 0.1.5 на Android. Демо-данные.</sub></p>
