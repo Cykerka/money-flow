@@ -141,8 +141,7 @@ eas build -p android --profile preview   # APK
 eas build -p android --profile production # AAB для Google Play
 ```
 
-<details>
-<summary><b>Структура проекта</b></summary>
+### Структура проекта
 
 ```
 apps/mobile/            Expo-приложение
@@ -160,8 +159,6 @@ docs/                   SPEC.md, TECH_PLAN.md, баннер
 supabase/migrations/    Схема БД для будущей облачной версии (не используется офлайн-сборкой)
 scripts/                Генерация иконок и вспомогательные скрипты
 ```
-
-</details>
 
 ---
 
